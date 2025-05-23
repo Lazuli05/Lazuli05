@@ -1,0 +1,3 @@
+- 👋 Hi, I’m Salix Lonsbury
+- 🌱 I’m currently studying Computer Engineering at the University of Alberta
+- 📫 My email is lonsbury@ualberta.ca
